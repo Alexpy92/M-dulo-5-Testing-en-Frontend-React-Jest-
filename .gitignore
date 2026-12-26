@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Reportes de cobertura de Jest
+coverage/
+
+# Archivos de entorno y logs
+.env
+*.log
+
+# Archivos del sistema / editor
+.DS_Store
+.vscode/
